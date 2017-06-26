@@ -1,0 +1,2 @@
+## How to set Home Page in Crusta ?
+Crusta doesn't comes with a home page. A dialog will ask you to set home page when you first install Crusta on your computer. To change home page - right click on the home button and click on 'set Home Page'. This lets you have a new home page for Crusta Browser.
