@@ -1,0 +1,1 @@
+To build Crusta from source, you need Qt5.9 or newer installed along with Qt Creator.
