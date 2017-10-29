@@ -5,5 +5,5 @@
 ### Steps
 - Clone the github repo via `git clone http://github.com/crustabrowser/crustabrowser`
 - Execute `make` and `qmake` in the directory `CrustaBrowser/crusta` (where `crusta.pro` is present) or use `Qt Creator` to load `crusta.pro` and build Crusta (prefer the `release build`).
-- Then go to the directory where the build `crusta` is present and copy the directors `3rd party` and `speeddial` from the cloned directory to the build directory.
+- Then go to the directory where the build `crusta` is present and copy the directors `3rd party`, `sidepanel` and `speeddial` from the cloned directory to the build directory.
 
