@@ -1,6 +1,6 @@
 ### Prerequisites
 - To build Crusta from source, you need `Qt5.9` or newer installed preferably with `Qt Creator`. 
-- You also need `Pepper Flash player plugin` to view flash dependent content using Crusta.
+- You also need `Pepper Flash player plugin` to view flash dependent content using Crusta. For windows you can install flash [here](https://fpdownload.adobe.com/pub/flashplayer/latest/help/install_flash_player_ppapi.exe).
 
 ### Steps
 - Clone the github repo via `git clone http://github.com/crustabrowser/crustabrowser`
